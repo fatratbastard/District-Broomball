@@ -11,3 +11,5 @@ A few days before the event, we’ll send out our exact meetup location within t
 We’ll bring Spikeball, cornhole, and Kan Jam, but feel free to bring any other yard games you enjoy, along with snacks and drinks. A note on alcohol: DC generally prohibits open alcohol in public outdoor spaces unless specifically permitted. Kenilworth does not list alcohol as allowed, so if you bring drinks, please be discreet and use good judgment.
 
 We’ll also be announcing several year-long awards during the picnic. Are you a first or second team all-star? Are you just a star? Find out on May 2!
+
+Be there or be square!
